@@ -1,0 +1,50 @@
+- !<AssetImportMetadata/37ea8248-8f0f-4f67-ac32-2f6a5556f530>
+  ImportedAssetIds:
+    JavaScriptAsset: !<reference> d9ad63c4-0856-419f-9684-8f49b7bff64b
+  ImporterName: JavaScriptAssetImporter
+  PrimaryAsset: !<reference> d9ad63c4-0856-419f-9684-8f49b7bff64b
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    USE_EASY_LENS: ""
+  AssetDataMap:
+    JavaScriptAsset: !<own> 410e2367-e1ff-4440-b593-53dc9630167b
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<ScriptAssetData/410e2367-e1ff-4440-b593-53dc9630167b>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  ComponentUid: fe7fc8e6-cf94-49e0-933a-2e0849c8997b
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    butterfly_left_cheek: false
+    butterfly_right_cheek: false
+    butterfly_sparkles: false
+    face_events: false
+    lux_retouch: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - lux_retouch: !<reference.ScriptComponent> 00000000-0000-0000-0000-000000000000
+      butterfly_left_cheek: !<reference.ScriptComponent> 00000000-0000-0000-0000-000000000000
+      butterfly_right_cheek: !<reference.ScriptComponent> 00000000-0000-0000-0000-000000000000
+      butterfly_sparkles: !<reference.ScriptComponent> 00000000-0000-0000-0000-000000000000
+      face_events: !<reference.ScriptComponent> 00000000-0000-0000-0000-000000000000
+  ScriptTypes:
+    -
+      {}

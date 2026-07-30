@@ -1,0 +1,19 @@
+CollapsedEntities:
+  type: stringset
+  value:
+    size: 13
+    values:
+      - Easy Lens
+      - Easy Lens/Generated Assets
+      - Easy Lens/Generated Assets/Pastel_Pearl_Butterfly-1.png
+      - Easy Lens/Generated Assets/Pastel_Pearl_Butterfly-2.png
+      - Easy Lens/Generated Assets/Pastel_Pearl_Butterfly-3.png
+      - Easy Lens/Generated Assets/Pastel_Pearl_Butterfly.png
+      - Easy Lens/Lens Components
+      - Easy Lens/Lens Components/Face Events_5.12.lsc
+      - Easy Lens/Lens Components/Face Retouch_5.14.lsc
+      - Easy Lens/Lens Components/Face Sticker_5.14.0.lsc
+      - Easy Lens/Lens Components/KiraKira Sparkle_5.12.0.lsc
+      - Easy Lens/LensController 2.js
+      - Easy Lens/LensController.js
+  options: 4

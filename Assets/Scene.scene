@@ -1,0 +1,654 @@
+- !<Scene/0a1ccb1a-fe88-4fbb-9883-e3af3c75fd99>
+  PackagePath: ""
+  objects:
+    - !<own> 00000000-0000-0065-0000-000000000064
+    - !<own> 0005641c-028d-459a-0000-000000014b4d
+    - !<own> a629d2c7-4d48-4203-ae58-45b8e7818c58
+    - !<own> 84248396-29fc-46fa-a996-ce68b1b1ae8c
+    - !<own> c45a0833-8d02-4556-a51a-589b1ad62af4
+  layers: !<Layers/267ee9a7-aff2-4f9d-9a49-f71214747d03>
+    userLayers:
+      - |
+        id: 11
+        name: Layer 1
+        color: 0
+
+      - |
+        id: 12
+        name: Layer 2
+        color: 1
+
+    HasOrtho: true
+  RenderOutput: !<reference> 923415f5-4245-4675-ade1-6d69d6d23e71
+  RenderPreviewOutput: !<reference> 923415f5-4245-4675-ade1-6d69d6d23e71
+  RenderOverlayOutput: !<reference> 00000000-0000-0000-0000-000000000000
+  PhysicsRootWorldSettings: !<reference> 00000000-0000-0000-0000-000000000000
+- !<SceneObject/00000000-0000-0065-0000-000000000064>
+  PrefabRemaps:
+    []
+  Name: Camera Object
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 40.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 00000000-0000-0065-0000-000000000065
+- !<Camera/00000000-0000-0065-0000-000000000065>
+  PrefabRemaps:
+    []
+  Name: Camera
+  Enabled: true
+  renderLayer: 1
+  MipmapLevel: 0
+  RenderOrder: 0
+  Size: 20.000000
+  Near: 1.000000
+  Far: 1000.000000
+  Fov: 63.541019
+  ClearColor: !<CameraClearColor>
+    Mode: None
+    Color: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}
+    InputTexture: !<reference> 00000000-0000-0000-0000-000000000000
+  ClearDepth: !<CameraClearDepth>
+    Mode: Value
+    Value: 1.000000
+    InputTexture: !<reference> 00000000-0000-0000-0000-000000000000
+  Aspect: 1.000000
+  CameraType: Perspective
+  DepthMode: Regular
+  DeviceProperty: All
+  AspectPreset: Custom
+  OitLayers: NoOit
+  RenderTarget: !<reference> 923415f5-4245-4675-ade1-6d69d6d23e71
+  DepthStencilRenderTarget: !<reference> 00000000-0000-0000-0000-000000000000
+  MaskTexture: !<reference> 00000000-0000-0000-0000-000000000000
+  RayTracing: !<reference> 00000000-0000-0000-0000-000000000000
+  DevicePropertiesSource: !<reference> 00000000-0000-0000-0000-000000000000
+- !<SceneObject/0005641c-028d-459a-0000-000000014b4d>
+  PrefabRemaps:
+    []
+  Name: Lighting
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 00056e79-b066-62ca-0000-000000001406
+    - !<own> 0005641c-028d-4630-0000-000000014b56
+  Components:
+    []
+- !<SceneObject/0005641c-028d-4630-0000-000000014b56>
+  PrefabRemaps:
+    []
+  Name: Light
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 40.000000, y: 85.000000, z: 20.000000}
+    Rotation: {x: 70.000000, y: 10.000000, z: 150.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 0005641c-028d-463e-0000-000000014b59
+- !<LightSource/0005641c-028d-463e-0000-000000014b59>
+  PrefabRemaps:
+    []
+  Name: Light Source
+  Enabled: true
+  renderLayer: 1835007
+  LightType: Directional
+  Intensity: 1.000000
+  CastShadows: false
+  ShadowDensity: 0.440000
+  ShadowBlurRadius: 4.000000
+  ShadowTextureSize: 512
+  AutoLightSourcePosition: true
+  AutoShadowFrustumSize: true
+  AutoShadowFrustumSizeExtend: 2.000000
+  ShadowFrustumSize: 30.000000
+  ShadowFrustumNearClipPlane: 1.000000
+  ShadowFrustumFarClipPlane: 1000.000000
+  UseEnvMapFromCamera: false
+  EnvMapFromCameraMode: Auto
+  EstimationSharpness: 1.000000
+  EnvMapExposure: 1.000000
+  EnvMapRotation: 0.000000
+  DiffuseEnvTexture: !<reference> 00000000-0000-0000-0000-000000000000
+  SpecularEnvTexture: !<reference> 00000000-0000-0000-0000-000000000000
+  Color: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowColor: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}
+  DynamicEnvInputTexture: !<reference> 00000000-0000-0000-0000-000000000000
+  InnerConeAngle: 0.000000
+  OuterConeAngle: 45.000000
+  DecayType: None
+  DecayLimit: false
+  DecayRange: 40.000000
+- !<SceneObject/00056e79-b066-62ca-0000-000000001406>
+  PrefabRemaps:
+    []
+  Name: Envmap
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 65.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 00056e79-b066-62f1-0000-000000001409
+- !<LightSource/00056e79-b066-62f1-0000-000000001409>
+  PrefabRemaps:
+    []
+  Name: Light Source
+  Enabled: true
+  renderLayer: 1835007
+  LightType: EnvMap
+  Intensity: 1.000000
+  CastShadows: false
+  ShadowDensity: 1.000000
+  ShadowBlurRadius: 0.000000
+  ShadowTextureSize: 512
+  AutoLightSourcePosition: false
+  AutoShadowFrustumSize: false
+  AutoShadowFrustumSizeExtend: 2.000000
+  ShadowFrustumSize: 30.000000
+  ShadowFrustumNearClipPlane: 1.000000
+  ShadowFrustumFarClipPlane: 1000.000000
+  UseEnvMapFromCamera: false
+  EnvMapFromCameraMode: Auto
+  EstimationSharpness: 1.000000
+  EnvMapExposure: 1.000000
+  EnvMapRotation: 0.000000
+  DiffuseEnvTexture: !<reference> 2013a19b-93c1-4f21-b7ea-876a33550c7b
+  SpecularEnvTexture: !<reference> d795fd46-e16b-4cb9-8dfb-4ef227298f7a
+  Color: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowColor: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}
+  DynamicEnvInputTexture: !<reference> 00000000-0000-0000-0000-000000000000
+  InnerConeAngle: 0.000000
+  OuterConeAngle: 45.000000
+  DecayType: None
+  DecayLimit: false
+  DecayRange: 40.000000
+- !<SceneObject/1348ef3a-d973-4ce9-b083-350688f3505f>
+  PrefabRemaps:
+    []
+  Name: Sticker On Face
+  Enabled: true
+  Layers: 4096
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> b1340437-3621-415f-ac52-1098ee2b4db0
+- !<ScriptComponent/1498eb95-2c14-4ba1-97c8-59e6184876e6>
+  PrefabRemaps:
+    []
+  Name: LensController 2
+  Enabled: true
+  ScriptAsset: !<reference> d9ad63c4-0856-419f-9684-8f49b7bff64b
+  ScriptInputsDefault:
+    {}
+  ScriptTypesDefault:
+    {}
+  ScriptInputs:
+    "":
+      lux_retouch: !<reference.ScriptComponent> b17937eb-a1ff-40f1-989b-65c0acf39ff0
+      butterfly_left_cheek: !<reference.ScriptComponent> b1340437-3621-415f-ac52-1098ee2b4db0
+      butterfly_right_cheek: !<reference.ScriptComponent> 686fbcb4-d7bf-4e39-8dac-7e67754c3d54
+      butterfly_sparkles: !<reference.ScriptComponent> 818cdde5-a22e-4342-9d79-8d76f3d33163
+      face_events: !<reference.ScriptComponent> 5f3adfa9-f1a4-4247-af82-babd4ff7e51b
+  ScriptTypes:
+    "":
+      {}
+- !<SceneObject/19402333-5837-4c9d-8752-1e5eaf6719db>
+  PrefabRemaps:
+    []
+  Name: Face Retouch
+  Enabled: true
+  Layers: 2048
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> b17937eb-a1ff-40f1-989b-65c0acf39ff0
+- !<SceneObject/20149f68-0cb4-4f3f-a0ef-7e0180992cc4>
+  PrefabRemaps:
+    []
+  Name: Artistic Makeup
+  Enabled: true
+  Layers: 2048
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    []
+- !<SceneObject/297b7236-413a-4e2a-96a3-408067f42b1f>
+  PrefabRemaps:
+    []
+  Name: Sticker On Face
+  Enabled: true
+  Layers: 4096
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 686fbcb4-d7bf-4e39-8dac-7e67754c3d54
+- !<SceneObject/516abf2c-f034-459a-8da6-ee69f9a861f6>
+  PrefabRemaps:
+    []
+  Name: Artistic Makeup
+  Enabled: true
+  Layers: 2048
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    []
+- !<SceneObject/535868ee-b6dd-47f3-ab97-90379b853379>
+  PrefabRemaps:
+    []
+  Name: Sparkles
+  Enabled: true
+  Layers: 4096
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 818cdde5-a22e-4342-9d79-8d76f3d33163
+- !<ScriptComponent/5f3adfa9-f1a4-4247-af82-babd4ff7e51b>
+  PrefabRemaps:
+    []
+  Name: Face Events
+  Enabled: true
+  ScriptAsset: !<reference> ac0fdb78-761d-4a47-80dc-86b6367592df
+  ScriptInputsDefault:
+    enableHint: true
+    headTiltThresholdAngle: true
+    headPrefab: true
+  ScriptTypesDefault:
+    {}
+  ScriptInputs:
+    "":
+      enableHint: true
+      headTiltThresholdAngle: !<float> 10.000000
+      headPrefab: !<reference.ObjectPrefab> a9b0e74e-8f83-48ca-8767-649f13197e07
+  ScriptTypes:
+    "":
+      {}
+- !<ScriptComponent/686fbcb4-d7bf-4e39-8dac-7e67754c3d54>
+  PrefabRemaps:
+    []
+  Name: Face Sticker
+  Enabled: true
+  ScriptAsset: !<reference> 8ff4f530-3e4b-46ba-8f36-61a632af9449
+  ScriptInputsDefault:
+    renderOrder: true
+    headIndex: true
+    faceMeshMaterial: true
+    billboardImageMaterial: true
+    faceMeshes: true
+    positionIcon: true
+    attachmentPointIcons: true
+    scaleIcon: true
+    modeIcon: true
+    eyeGeometryEnabledIcon: true
+  ScriptTypesDefault:
+    {}
+  ScriptInputs:
+    "":
+      blockId: butterfly_right_cheek
+      renderOrder: 0
+      headIndex: 0
+      texture: !<reference.Texture> 3d5bc096-56e8-4638-a331-907a6a96c74e
+      isSurfaceMode: true
+      attachmentPoint: RightCheek
+      scale: 0.080000
+      isEyeGeometryEnabled: false
+      faceMeshMaterial: !<reference.Material> 7d7fa5ef-d8a7-46e0-9991-6fb8198d2d4d
+      billboardImageMaterial: !<reference.Material> ce28e424-a0ea-4fd6-80af-49015c720106
+      faceMeshes: !<reference.RenderMesh[]>
+        - !<reference> f1927529-8e35-43e8-b538-83c6601a57bc
+        - !<reference> 0ef6be2e-c8db-4dfb-99c3-b8f499563d2e
+        - !<reference> f71ca32e-4ed3-4b8f-bc64-5220dfe42ef9
+        - !<reference> 97d22bb5-26b5-45cb-b7f9-75af69b1ab1c
+      positionIcon: !<reference.Texture> 802c8b99-7867-4041-9a67-a992a93a89dc
+      attachmentPointIcons: !<reference.Texture[]>
+        - !<reference> a4708372-02ff-4754-b54d-0337fd88f7b3
+        - !<reference> 9dad5c64-75a7-4ac7-8768-4b2210ab53d8
+        - !<reference> 4676d0e3-e0d7-469d-a24d-0a30c9ff6b68
+        - !<reference> 09d52167-08d0-4c29-8538-0bf0f44002b2
+        - !<reference> ba7a207b-145f-4ff4-976c-bf884b6eeb9e
+        - !<reference> 85cd4a30-6fea-4047-b1e3-36d04e8fbd77
+        - !<reference> 236cc011-ba7a-41f3-8ca2-07707b2904f0
+        - !<reference> 015a272c-eccb-4c65-96b6-5a83c2dfa00d
+        - !<reference> 882829f8-9885-404b-a8f5-865ac92f6ca3
+        - !<reference> ec82ee43-52cb-465a-a5e7-a2a3ba3fe912
+      scaleIcon: !<reference.Texture> c8466125-5898-4830-9b31-cfd5654b6b00
+      modeIcon: !<reference.Texture> de106cd1-82fd-4e15-a57c-10857478f0db
+      eyeGeometryEnabledIcon: !<reference.Texture> bed444aa-193b-43fd-975d-1f43df0af45a
+  ScriptTypes:
+    "":
+      {}
+- !<Camera/6c1c5170-a79c-4a7e-bd98-f8e6c4122e92>
+  PrefabRemaps:
+    []
+  Name: Camera
+  Enabled: true
+  renderLayer: 4096
+  MipmapLevel: 0
+  RenderOrder: 20
+  Size: 20.000000
+  Near: 1.000000
+  Far: 1000.000000
+  Fov: 63.541019
+  ClearColor: !<CameraClearColor>
+    Mode: None
+    Color: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}
+    InputTexture: !<reference> 00000000-0000-0000-0000-000000000000
+  ClearDepth: !<CameraClearDepth>
+    Mode: Value
+    Value: 1.000000
+    InputTexture: !<reference> 00000000-0000-0000-0000-000000000000
+  Aspect: 1.000000
+  CameraType: Perspective
+  DepthMode: Regular
+  DeviceProperty: All
+  AspectPreset: Custom
+  OitLayers: NoOit
+  RenderTarget: !<reference> 923415f5-4245-4675-ade1-6d69d6d23e71
+  DepthStencilRenderTarget: !<reference> 00000000-0000-0000-0000-000000000000
+  MaskTexture: !<reference> 00000000-0000-0000-0000-000000000000
+  RayTracing: !<reference> 00000000-0000-0000-0000-000000000000
+  DevicePropertiesSource: !<reference> 00000000-0000-0000-0000-000000000000
+- !<ScriptComponent/818cdde5-a22e-4342-9d79-8d76f3d33163>
+  PrefabRemaps:
+    []
+  Name: KiraKira Sparkle
+  Enabled: true
+  ScriptAsset: !<reference> 576700e6-71a7-4819-a238-d67ea4970589
+  ScriptInputsDefault:
+    rotationSpeed: true
+    texture: true
+    meshControl: true
+    controlMaterial: true
+    avgColorMaterial: true
+    normalizeMaterial: true
+    detectorMaterial: true
+    reduceMaterial: true
+    drawReduceMaterial: true
+    accumMaterial: true
+    backgroundSegmentationTexture: true
+    userSegmentationTexture: true
+    sparkleTexture: true
+    colorIcon: true
+    scaleIcon: true
+    maskIcon: true
+    densityIcon: true
+    brightnessIcon: true
+    rotationIcon: true
+    fadeIcon: true
+    userIcon: true
+    backgroundIcon: true
+  ScriptTypesDefault:
+    {}
+  ScriptInputs:
+    "":
+      blockId: butterfly_sparkles
+      color: !<Vec3> {x: 1.000000, y: 0.920000, z: 0.820000}
+      segmentationMode: 1
+      sparklesDensity: 0.120000
+      speed: 0.350000
+      rotationSpeed: 0.040000
+      scale: 0.140000
+      brightness: 0.450000
+      texture: !<reference.Texture> 3f3adafa-d40f-4087-aa5d-0025fe501d0a
+      meshControl: !<reference.RenderMesh> 238800a8-9942-4cd4-9b77-088012d78454
+      controlMaterial: !<reference.Material> 8b3a851d-074e-467f-b740-889a6d05a8e7
+      avgColorMaterial: !<reference.Material> dd459a88-8b7b-44c7-82f5-db3bb061008b
+      normalizeMaterial: !<reference.Material> 5d67eb05-42f3-4f0e-8208-3c0831dfbf09
+      detectorMaterial: !<reference.Material> e95e8936-96b1-4b4d-98c0-c127470f9991
+      reduceMaterial: !<reference.Material> e5438a38-21b2-40ca-9fb1-d231e402f64d
+      drawReduceMaterial: !<reference.Material> 9fa127e7-57e4-4f07-8663-73511a0e92f1
+      accumMaterial: !<reference.Material> ece20af0-2bf5-4715-8ba5-9cfa2f47d4f0
+      backgroundSegmentationTexture: !<reference.Texture> 9fbcb3c2-a028-4305-b203-5ffa58c0ce29
+      userSegmentationTexture: !<reference.Texture> 6d8ecc1e-a54e-4535-86ea-345e2e8007a3
+      sparkleTexture: !<reference.Texture> 37873d72-ead7-4ce2-83b0-b407f0b4a2a8
+      colorIcon: !<reference.Texture> 9e848e4e-b52a-4ea0-a14b-5c524cf63924
+      scaleIcon: !<reference.Texture> 66a5b9b1-5bd0-45dd-8521-200797e84d66
+      maskIcon: !<reference.Texture> ebed4bd9-29d3-4c01-836d-07ead277f89e
+      densityIcon: !<reference.Texture> 3fda36ed-04bd-4611-bf6a-f38bae635e89
+      brightnessIcon: !<reference.Texture> aeef4e37-df0b-406d-8a1a-9d7b2b7ec470
+      rotationIcon: !<reference.Texture> 1af28de3-8ee3-401f-ab3d-77fdb7020e5e
+      fadeIcon: !<reference.Texture> 09249f45-e91d-4ebe-8e6e-803f2e37679b
+      userIcon: !<reference.Texture> 044ad11b-5f40-4442-bf3e-0e85f937de38
+      backgroundIcon: !<reference.Texture> 2185691b-4b61-4f4d-9ac3-816338efecb0
+  ScriptTypes:
+    "":
+      {}
+- !<SceneObject/84248396-29fc-46fa-a996-ce68b1b1ae8c>
+  PrefabRemaps:
+    []
+  Name: 3D Foreground Camera
+  Enabled: true
+  Layers: 4096
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 40.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 1348ef3a-d973-4ce9-b083-350688f3505f
+    - !<own> 297b7236-413a-4e2a-96a3-408067f42b1f
+    - !<own> 535868ee-b6dd-47f3-ab97-90379b853379
+    - !<own> a0e1587a-4a42-4bf0-b614-712a8f96da78
+  Components:
+    - !<own> 6c1c5170-a79c-4a7e-bd98-f8e6c4122e92
+- !<SceneObject/a0e1587a-4a42-4bf0-b614-712a8f96da78>
+  PrefabRemaps:
+    []
+  Name: Face Events
+  Enabled: true
+  Layers: 4096
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 5f3adfa9-f1a4-4247-af82-babd4ff7e51b
+- !<SceneObject/a629d2c7-4d48-4203-ae58-45b8e7818c58>
+  PrefabRemaps:
+    []
+  Name: 3D Face Camera
+  Enabled: true
+  Layers: 2048
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 40.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 20149f68-0cb4-4f3f-a0ef-7e0180992cc4
+    - !<own> 516abf2c-f034-459a-8da6-ee69f9a861f6
+    - !<own> 19402333-5837-4c9d-8752-1e5eaf6719db
+  Components:
+    - !<own> b7819b68-84ba-439d-b30a-14a99f84ffd9
+- !<ScriptComponent/b1340437-3621-415f-ac52-1098ee2b4db0>
+  PrefabRemaps:
+    []
+  Name: Face Sticker
+  Enabled: true
+  ScriptAsset: !<reference> 8ff4f530-3e4b-46ba-8f36-61a632af9449
+  ScriptInputsDefault:
+    renderOrder: true
+    headIndex: true
+    faceMeshMaterial: true
+    billboardImageMaterial: true
+    faceMeshes: true
+    positionIcon: true
+    attachmentPointIcons: true
+    scaleIcon: true
+    modeIcon: true
+    eyeGeometryEnabledIcon: true
+  ScriptTypesDefault:
+    {}
+  ScriptInputs:
+    "":
+      blockId: butterfly_left_cheek
+      renderOrder: 0
+      headIndex: 0
+      texture: !<reference.Texture> f21af313-7110-44ae-91d4-5930e93a13d0
+      isSurfaceMode: true
+      attachmentPoint: LeftCheek
+      scale: 0.080000
+      isEyeGeometryEnabled: false
+      faceMeshMaterial: !<reference.Material> 7d7fa5ef-d8a7-46e0-9991-6fb8198d2d4d
+      billboardImageMaterial: !<reference.Material> ce28e424-a0ea-4fd6-80af-49015c720106
+      faceMeshes: !<reference.RenderMesh[]>
+        - !<reference> f1927529-8e35-43e8-b538-83c6601a57bc
+        - !<reference> 0ef6be2e-c8db-4dfb-99c3-b8f499563d2e
+        - !<reference> f71ca32e-4ed3-4b8f-bc64-5220dfe42ef9
+        - !<reference> 97d22bb5-26b5-45cb-b7f9-75af69b1ab1c
+      positionIcon: !<reference.Texture> 802c8b99-7867-4041-9a67-a992a93a89dc
+      attachmentPointIcons: !<reference.Texture[]>
+        - !<reference> a4708372-02ff-4754-b54d-0337fd88f7b3
+        - !<reference> 9dad5c64-75a7-4ac7-8768-4b2210ab53d8
+        - !<reference> 4676d0e3-e0d7-469d-a24d-0a30c9ff6b68
+        - !<reference> 09d52167-08d0-4c29-8538-0bf0f44002b2
+        - !<reference> ba7a207b-145f-4ff4-976c-bf884b6eeb9e
+        - !<reference> 85cd4a30-6fea-4047-b1e3-36d04e8fbd77
+        - !<reference> 236cc011-ba7a-41f3-8ca2-07707b2904f0
+        - !<reference> 015a272c-eccb-4c65-96b6-5a83c2dfa00d
+        - !<reference> 882829f8-9885-404b-a8f5-865ac92f6ca3
+        - !<reference> ec82ee43-52cb-465a-a5e7-a2a3ba3fe912
+      scaleIcon: !<reference.Texture> c8466125-5898-4830-9b31-cfd5654b6b00
+      modeIcon: !<reference.Texture> de106cd1-82fd-4e15-a57c-10857478f0db
+      eyeGeometryEnabledIcon: !<reference.Texture> bed444aa-193b-43fd-975d-1f43df0af45a
+  ScriptTypes:
+    "":
+      {}
+- !<ScriptComponent/b17937eb-a1ff-40f1-989b-65c0acf39ff0>
+  PrefabRemaps:
+    []
+  Name: Face Retouch
+  Enabled: true
+  ScriptAsset: !<reference> 36121999-5783-4d4d-bf87-5c9835b89742
+  ScriptInputsDefault:
+    beautyPrefab: true
+    smoothingIntensity: true
+    autoMode: true
+    softSkinIntensity: true
+    teethWhiteningIntensity: true
+    eyeSharpeningIntensity: true
+    eyeWhiteningIntensity: true
+    smoothingButtonTexture: true
+    softSkinButtonTexture: true
+    teethWhiteningButtonTexture: true
+    eyeSharpeningButtonTexture: true
+    eyeWhiteningButtonTexture: true
+    autoModeButtonTexture: true
+  ScriptTypesDefault:
+    {}
+  ScriptInputs:
+    "":
+      blockId: lux_retouch
+      beautyPrefab: !<reference.ObjectPrefab> a5eb41c1-125e-4989-98c7-2f05e960d780
+      smoothingIntensity: !<float> 0.000000
+      autoMode: true
+      softSkinIntensity: !<float> 1.000000
+      teethWhiteningIntensity: 0.400000
+      eyeSharpeningIntensity: 0.700000
+      eyeWhiteningIntensity: 0.300000
+      smoothingButtonTexture: !<reference.Texture> 5ade0074-eb26-4257-86bc-cc335781b678
+      softSkinButtonTexture: !<reference.Texture> 325e5005-18ea-4d5b-a410-61744988e8b3
+      teethWhiteningButtonTexture: !<reference.Texture> 126e2604-14d5-495c-9a4c-270d41f02992
+      eyeSharpeningButtonTexture: !<reference.Texture> 8c4ca842-5f14-4d47-a9fb-18787ce7b6a0
+      eyeWhiteningButtonTexture: !<reference.Texture> 131a8c50-bb79-4861-afec-7abbe7a46e73
+      autoModeButtonTexture: !<reference.Texture> 6be52183-40c0-474c-aa39-d0a6e175ce27
+  ScriptTypes:
+    "":
+      {}
+- !<Camera/b7819b68-84ba-439d-b30a-14a99f84ffd9>
+  PrefabRemaps:
+    []
+  Name: Camera
+  Enabled: true
+  renderLayer: 2048
+  MipmapLevel: 0
+  RenderOrder: 10
+  Size: 20.000000
+  Near: 1.000000
+  Far: 1000.000000
+  Fov: 63.541019
+  ClearColor: !<CameraClearColor>
+    Mode: None
+    Color: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}
+    InputTexture: !<reference> 00000000-0000-0000-0000-000000000000
+  ClearDepth: !<CameraClearDepth>
+    Mode: Value
+    Value: 1.000000
+    InputTexture: !<reference> 00000000-0000-0000-0000-000000000000
+  Aspect: 1.000000
+  CameraType: Perspective
+  DepthMode: Regular
+  DeviceProperty: All
+  AspectPreset: Custom
+  OitLayers: NoOit
+  RenderTarget: !<reference> 923415f5-4245-4675-ade1-6d69d6d23e71
+  DepthStencilRenderTarget: !<reference> 00000000-0000-0000-0000-000000000000
+  MaskTexture: !<reference> 00000000-0000-0000-0000-000000000000
+  RayTracing: !<reference> 00000000-0000-0000-0000-000000000000
+  DevicePropertiesSource: !<reference> 00000000-0000-0000-0000-000000000000
+- !<SceneObject/c45a0833-8d02-4556-a51a-589b1ad62af4>
+  PrefabRemaps:
+    []
+  Name: Main Controller
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 1498eb95-2c14-4ba1-97c8-59e6184876e6
